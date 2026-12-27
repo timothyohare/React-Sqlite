@@ -5,18 +5,18 @@
   "compilerOptions": {
     "lib": [
       "dom",
-      "es2015"
+      "es2020", "dom.iterable"
     ],
     "jsx": "react-jsx",
     "esModuleInterop": true,
-    "target": "es5",
+    "target": "es2020",
     "allowJs": true,
     "skipLibCheck": true,
     "allowSyntheticDefaultImports": true,
     "strict": true,
     "forceConsistentCasingInFileNames": true,
     "module": "esnext",
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "resolveJsonModule": true,
     "isolatedModules": true,
     "noEmit": true,

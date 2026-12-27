@@ -1,9 +1,10 @@
 import { render, screen } from '@testing-library/react';
-import CompanyRegister from './companies';
+import { CompanyRegister } from './companies';
+import axios from 'axios';
 
 test('renders CompanyRegister', async () => {
-  const rootElement = document.getElementById('root')
-  render(<CompanyRegister />, rootElement);
-  const linkElement = screen.getByText(/Exchange Symbol/i);
+  vi.spyOn(axios, 'get').mockResolvedValue({ data: [] });
+  render(<CompanyRegister />);
+  const linkElement = await screen.findByText(/Exchange Symbol/i);
   expect(linkElement).toBeInTheDocument();
 });
